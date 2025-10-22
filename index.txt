@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divine Providence Sisters School</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f8fafc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #004aad, #007bff);
+      color: white;
+      text-align: center;
+      padding: 40px 15px;
+    }
+    header img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+    }
+    header p {
+      font-size: 1.1em;
+      margin-top: 5px;
+    }
+
+    /* Navigation */
+    nav {
+      background: #002d72;
+      text-align: center;
+      padding: 12px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #004aad;
+      border-bottom: 3px solid #00bfff;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #005ecb;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .gallery img {
+      width: 220px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+      background: #002d72;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      section {
+        padding: 20px;
+      }
+      .gallery img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="home">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/School_logo_example.png" alt="Divine Providence Sisters School Logo">
+    <h1>Divine Providence Sisters School</h1>
+    <p>“Educating with Love, Wisdom, and Discipline.”</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#online">Online Services</a>
+    <a href="#books">Books</a>
+    <a href="#uniform">Uniform</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Our School</h2>
+    <p>Founded by the Sisters of Divine Providence, our school provides quality education rooted in values of faith, respect, and excellence. We focus on nurturing the full potential of each child through academic, spiritual, and moral development.</p>
+    
+    <h3>Direction of Place</h3>
+    <p><strong>Location:</strong> Debre Berhan, near Millennium School, in 04 Kebele, Ethiopia.</p>
+    <p>We are easily accessible by main road and located within a safe and quiet environment.</p>
+
+    <h3>Contact Person</h3>
+    <p><strong>Sr. Maria Kidane</strong> – School Administrator</p>
+    <p>📞 +251 911 345 678 | ✉️ maria.kidane@divineprovidence.edu.et</p>
+  </section>
+
+  <!-- Online Education & Services -->
+  <section id="online">
+    <h2>Online Education & Services</h2>
+    <p>We provide a digital platform for both students and parents to stay connected and continue learning remotely.</p>
+    
+    <ul>
+      <li><strong>Online Education Follow-Up:</strong> Students can log in to our e-learning platform to access class notes, assignments, and video lessons.  
+        <a href="#" class="btn">Go to E-Learning</a></li>
+      <br>
+      <li><strong>Online Registration:</strong> New students can register through our online system by completing the registration form and uploading required documents.  
+        <a href="#" class="btn">Register Now</a></li>
+      <br>
+      <li><strong>Online Payment:</strong> Parents can pay tuition and other fees safely through our online payment portal.  
+        <a href="#" class="btn">Pay Online</a></li>
+    </ul>
+  </section>
+
+  <!-- Books Section -->
+  <section id="books">
+    <h2>School Books Online</h2>
+    <p>We offer easy access to our digital library. Students can read or download textbooks and reference materials anytime.</p>
+    <a href="#" class="btn">View Online Books</a>
+  </section>
+
+  <!-- Uniform Section -->
+  <section id="uniform">
+    <h2>School Uniform</h2>
+    <p>Our uniform represents unity, discipline, and pride in our school community.</p>
+    <ul>
+      <li><strong>Girls:</strong> Light blue blouse, navy blue skirt, black shoes.</li>
+      <li><strong>Boys:</strong> Light blue shirt, navy blue trousers, black shoes.</li>
+    </ul>
+    <p>Uniforms are available at the school store or can be ordered online.</p>
+    <a href="#" class="btn">Order Uniform</a>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&w=400&q=60" alt="Classroom" />
+      <img src="https://images.unsplash.com/photo-1600721210468-3a43e07f7608?auto=format&fit=crop&w=400&q=60" alt="Science Lab" />
+      <img src="https://images.unsplash.com/photo-1529078155058-5d716f45d604?auto=format&fit=crop&w=400&q=60" alt="Students Activity" />
+      <img src="https://images.unsplash.com/photo-1596496053833-2e6e02f8a34c?auto=format&fit=crop&w=400&q=60" alt="School Event" />
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Divine Providence Sisters School, Debre Berhan, near Millennium School, in 04 Kebele, Ethiopia</p>
+    <p><strong>Phone:</strong> +251 911 345 678</p>
+    <p><strong>Email:</strong> info@divineprovidence.edu.et</p>
+    <p><strong>Office Hours:</strong> Monday–Friday, 8:00 AM – 5:00 PM</p>
+
+    <p><strong>Google Map:</strong></p>
+    <iframe 
+      src="https://www.google.com/maps?q=Debre+Berhan+Millennium+School,+Ethiopia&output=embed" 
+      width="100%" height="300" style="border:0; border-radius:10px;"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Divine Providence Sisters School. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
